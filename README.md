@@ -1,16 +1,14 @@
-## Hi there 👋
+# SOYONG KIM 김서영
 
-<!--
-**suesoyongkim/suesoyongkim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphic designer based in Seoul, South Korea.
+서울을 기반으로 활동하는 그래픽 디자이너입니다.
 
-Here are some ideas to get you started:
+Interested in graphic design, web design, digital culture, archives, and independent publishing.
+그래픽 디자인, 웹 디자인, 디지털 문화, 아카이브, 독립출판에 관심이 있습니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Contact
+
+- Instagram: [@s.oyongkim](https://www.instagram.com/s.oyongkim/)
+- Email: [suesoyongkim@gmail.com](mailto:suesoyongkim@gmail.com)
+
+*Always making something.*

@@ -288,10 +288,16 @@
   };
   function externalProjectLinks(urlsRaw) {
     const urls = String(urlsRaw || '').split(/\r?\n|\s*\|\s*/).map(s=>s.trim()).filter(Boolean);
-    return urls.map(raw=>{
+    return urls.map(raw => {
+      let value = raw.replace(/^<|>$/g, '').trim();
+      const markdownLink = value.match(/^\[[^\]]+\]\((https?:\/\/[^)]+)\)$/i);
+      if (markdownLink) value = markdownLink[1];
+      if (/^(?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)+(?:[\/:?#]|$)/i.test(value) && !/^https?:\/\//i.test(value)) {
+        value = `https://${value}`;
+      }
       try {
-        const url=new URL(raw);
-        return ['https:','http:'].includes(url.protocol) ? {url:url.href} : null;
+        const url = new URL(value);
+        return ['https:', 'http:'].includes(url.protocol) && url.hostname.includes('.') ? {url:url.href} : null;
       } catch (_) { return null; }
     }).filter(Boolean);
   }

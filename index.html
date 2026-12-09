@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A portfolio of web design, editorial design, photography, typography, and creative development.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="suesoyongkim">
+  <meta property="og:description" content="Web design, editorial design, photography, typography, and creative development.">
+  <meta name="twitter:card" content="summary">
+  <title>suesoyongkim</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=0cebf63662">
+</head>
+<body class="onepage">
+  <header>
+    <a class="logo" href="./" data-page-link="home" aria-label="Go to Home">suesoyongkim</a>
+  </header>
+
+  <main id="site-main">
+  <section id="page-home" class="site-section home-main" aria-label="Home">
+    <h1 class="sr-only">suesoyongkim</h1>
+    <button id="ascii-trigger" aria-label="Interactive ASCII artwork" aria-description="Touch to scatter characters. Artwork changes automatically over time."><span id="ascii-stage"><pre id="ascii-art" aria-hidden="true"></pre></span></button>
+    <div id="home-bottom-bar">
+      <span>LET THE WORD BREAK!</span>
+    </div>
+  </section>
+
+  <section id="page-work" class="site-section work-main" aria-label="Selected work">
+    <div class="work-list" id="work-list" aria-live="polite">
+      <p class="page-loading">Loading…</p>
+      <noscript><p>suesoyongkim. Selected graphic design, web design, editorial design, photography, and creative development.</p></noscript>
+    </div>
+  </section>
+  </main>
+
+  <dialog id="about-modal" class="about-modal" aria-label="About">
+    <div class="about-modal-toolbar">
+      <button type="button" class="about-modal-close" aria-label="Close About">×</button>
+    </div>
+    <div class="about-content">
+      <div id="about-layout" class="about-layout" aria-live="polite">
+        <section class="about-intro-column">
+          <h2 class="about-heading">ABOUT</h2>
+          <p class="about-status">Loading…</p>
+          <section class="about-contact-block" id="about-contact" aria-label="Contact information">
+            <h2 class="about-heading">CONTACT</h2>
+            <div class="contact-list" id="contactContent" aria-live="polite">
+              <p class="page-loading" id="contactStatus">Loading…</p>
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <footer id="site-footer"><span>© 2026 SUESOYONGKIM</span></footer>
+  <div id="orbit" aria-hidden="true"></div>
+
+    <script src="ascii.js?v=ea2e35c59d" defer></script>
+  <script src="work.js?v=7fb0874460" defer></script>
+  <script src="cv.js?v=0028538979" defer></script>
+  <script src="script.js?v=f7bc3ca0f0" defer></script>
+</body>
+</html>

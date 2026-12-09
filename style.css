@@ -341,7 +341,7 @@ body.onepage .work-project-panel .work-inline-description-text{margin:0;font:400
 body.onepage .work-project-panel .work-inline-description-text+.work-inline-description-text{margin-top:0;}
 body.onepage .work-project-panel .work-inline-description{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start;width:100%;max-width:none;}
 body.onepage .work-project-panel .work-inline-description-text{min-width:0;}
-body.onepage .work-project-panel .work-inline-description-text:only-child{grid-column:1 / -1;column-count:2;column-gap:20px;}
+body.onepage .work-project-panel .work-inline-description-text:only-child{grid-column:1 / -1;column-count:1;}
 @media (max-width:650px){
 body.onepage .work-project-panel .work-inline-description{padding:4px 0 17px;grid-template-columns:minmax(0,1fr);row-gap:14px;}
 body.onepage .work-project-panel .work-inline-description-text:only-child{grid-column:auto;column-count:1;}

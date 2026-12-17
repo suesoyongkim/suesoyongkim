@@ -529,3 +529,10 @@ body.onepage .about-modal .about-layout{display:flex;flex-direction:column;gap:1
 body.onepage .about-modal .about-intro-column,
 body.onepage .about-modal .about-sections-column{height:auto;min-height:0;max-height:none;overflow:visible;overscroll-behavior:auto;}
 }
+
+@media (max-width:650px){
+body.onepage .home-main{padding-left:0;padding-right:0;}
+body.onepage #ascii-trigger{padding-left:0;padding-right:0;pointer-events:none;-webkit-tap-highlight-color:transparent;}
+body.onepage #ascii-stage{pointer-events:auto;touch-action:pan-y;-webkit-tap-highlight-color:transparent;}
+body.onepage #home-bottom-bar > span:first-child{font-size:clamp(9px,2.95vw,12px);}
+}

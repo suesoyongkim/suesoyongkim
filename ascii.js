@@ -121,11 +121,11 @@ function fitAsciiToScreen(){
   const availableWidth = Math.max(100, asciiTrigger.clientWidth - paddingX - 12);
   const mobile = window.innerWidth <= 650;
 
-  const stageWidth = Math.min(1180, availableWidth * (mobile ? .91 : .83));
+  const stageWidth = Math.min(1180, availableWidth * (mobile ? 1 : .83));
   const baseStageHeight = mobile
-    ? Math.min(145, Math.max(85, window.innerHeight * .19))
+    ? Math.min(165, Math.max(100, window.innerHeight * .22))
     : Math.min(265, Math.max(160, window.innerHeight * .30));
-  const maxInkWidth = stageWidth * .94;
+  const maxInkWidth = stageWidth * (mobile ? .98 : .94);
   const maxInkHeight = baseStageHeight * .92;
   const lineHeightRatio = 1.12;
 
@@ -274,15 +274,11 @@ function scatterMobileTouch(event) {
   let centerX = event.clientX;
   let centerY = event.clientY;
   let shortest = Infinity;
-  let closest = null;
   for (const glyph of glyphs) {
     const distance = Math.hypot(glyph.cx - centerX, glyph.cy - centerY);
-    if (distance < shortest) { shortest = distance; closest = glyph; }
+    if (distance < shortest) shortest = distance;
   }
-  if (shortest > 65 && closest) {
-    centerX = closest.cx;
-    centerY = closest.cy;
-  }
+  if (shortest > 22) return;
   for (const glyph of glyphs) {
     if (Math.hypot(glyph.cx - centerX, glyph.cy - centerY) > 65) continue;
     if (Math.random() > .88) continue;
